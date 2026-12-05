@@ -16,4 +16,4 @@ Prowadzi: **Aneta Popiołek** – matematyk, Microsoft Certified Trainer (PL-300
 - ▶️ YouTube: [@AnalitykaDlaBiznesu](https://www.youtube.com/@AnalitykaDlaBiznesu)
 - 📷 Instagram: [@analityka_dla_biznesu](https://www.instagram.com/analityka_dla_biznesu)
 
-💼 Szkolenia dla firm: kontakt@analitykadlabiznesu.pl
+💼 Szkolenia: kontakt@analitykadlabiznesu.pl
